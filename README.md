@@ -6,7 +6,7 @@
 
 ## 已收录 Skill
 
-### [`may-game-import-filter`](./skills/may-game-import-filter) — 游戏多语言 Excel 分析与 memoQ 12.x 过滤器生成
+### [`memoq-excel-game-import-filter`](./skills/memoq-excel-game-import-filter) — 游戏多语言 Excel 分析与 memoQ 12.x 过滤器生成
 
 输入一份游戏多语言 Excel（`.xlsx` / `.xlsm`），两步式自动完成表结构诊断与可直接导入 memoQ 12.x 的 `.mqres` 过滤器生成：
 
@@ -44,13 +44,13 @@
 git clone https://github.com/Jiangjiang9601/memoq-skills.git
 ```
 
-将 `skills/may-game-import-filter` 复制到你的工具技能目录：
+将 `skills/memoq-excel-game-import-filter` 复制到你的工具技能目录：
 
 - **全局可用（Cindy / Claude Code / Codex 共享目录）**：
-  - Windows：`%USERPROFILE%\.agents\skills\may-game-import-filter`
-  - macOS / Linux：`~/.agents/skills/may-game-import-filter`
+  - Windows：`%USERPROFILE%\.agents\skills\memoq-excel-game-import-filter`
+  - macOS / Linux：`~/.agents/skills/memoq-excel-game-import-filter`
 - **仅限单个项目或单个 Cindy 伙伴使用**：
-  - 复制到对应工作区下的 `.agents/skills/may-game-import-filter`
+  - 复制到对应工作区下的 `.agents/skills/memoq-excel-game-import-filter`
 
 重启或新开会话后生效。
 
@@ -64,13 +64,13 @@ git clone https://github.com/Jiangjiang9601/memoq-skills.git
 
 ```bash
 # 1) 只读分析 Excel 并输出 Markdown 确认表
-python skills/may-game-import-filter/scripts/analyze_game_excel.py path/to/game.xlsx --markdown
+python skills/memoq-excel-game-import-filter/scripts/analyze_game_excel.py path/to/game.xlsx --markdown
 
 # 2) 按确认后的 spec.json 生成 .mqres 并自动校验
-python skills/may-game-import-filter/scripts/build_mqres.py path/to/spec.json path/to/output_dir
+python skills/memoq-excel-game-import-filter/scripts/build_mqres.py path/to/spec.json path/to/output_dir
 
 # 3) 校验任意已生成的 .mqres 文件
-python skills/may-game-import-filter/scripts/build_mqres.py path/to/filter.mqres --validate
+python skills/memoq-excel-game-import-filter/scripts/build_mqres.py path/to/filter.mqres --validate
 ```
 
 ---
@@ -82,7 +82,7 @@ memoq-skills/
 ├── LICENSE
 ├── README.md
 └── skills/
-    └── may-game-import-filter/
+    └── memoq-excel-game-import-filter/
         ├── SKILL.md
         ├── agents/openai.yaml
         ├── scripts/

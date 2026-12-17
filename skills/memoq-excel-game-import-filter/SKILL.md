@@ -1,5 +1,5 @@
 ---
-name: may-game-import-filter
+name: memoq-excel-game-import-filter
 description: 分析游戏多语言 Excel 文本并生成可直接导入 memoQ 12.x 的多语言分隔文本过滤器 / 层叠过滤器（.mqres），支持多 Sheet、隐藏页、长度限制列、已有译文（已编辑）、换行断句、变量与富文本标签正则保护，以及「中→英日韩繁 / 英→小语种」两段接力拆套。当用户说「这是一个游戏的 Excel 文本」「帮我分析游戏 Excel」「生成游戏 memoQ 过滤器」或提供游戏多语言表格准备导入 memoQ 时使用。不负责非表格格式（Word/IDML/XML/JSON 过滤器）及 memoQ 服务器故障排查。
 ---
 
