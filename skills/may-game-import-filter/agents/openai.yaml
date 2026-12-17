@@ -1,0 +1,4 @@
+interface:
+  display_name: "memoQ 游戏 Excel 过滤器"
+  short_description: "分析游戏多语言 Excel 并生成 memoQ 12.x 层叠过滤器 (.mqres)"
+  default_prompt: "使用 $may-game-import-filter 分析这份游戏多语言 Excel 文本，列出各 Sheet、列角色与候选正则标签，确认后生成可直接导入 memoQ 的过滤器 .mqres。"
